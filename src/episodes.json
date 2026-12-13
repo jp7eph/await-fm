@@ -1,6 +1,20 @@
 {
   "episodes": [
     {
+      "id": "9f2006c6-abd0-4113-ac85-85ffc4b48bf9",
+      "title": "#9 Don't Be Evil, Just Don't Ban Me",
+      "topics": [
+        "AIエージェント「Muse」の実用性",
+        "ブラックフライデーとOura ring5"
+      ],
+      "description": "AIエージェント「Muse」の実用性 / ブラックフライデーとOura ring5",
+      "link": "https://open.spotify.com/episode/6rUU38WBHEPL7myFOGzawg",
+      "audioUrl": "https://anchor.fm/s/1068bb738/podcast/play/131241233/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2Fca6768e6-6216-345b-98c4-9b7bb958813f.mp3",
+      "durationSeconds": 5122,
+      "publishedAt": "2026-12-12T14:01:57Z",
+      "embedSrc": "https://open.spotify.com/embed/episode/6rUU38WBHEPL7myFOGzawg?utm_source=generator"
+    },
+    {
       "id": "5e1c6b7f-18b1-4749-9348-e3723ef697d6",
       "title": "#8 Left-Handed Extremist",
       "topics": [
